@@ -1,0 +1,220 @@
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 473:Plugin executed on: 'win32'
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 474:Plugin executed with python version: '3.11.18 (main, Nov  1 2026, 05:15:40) [MSC v.1951 64 bit (AMD64)]'
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 475:KiCad build version: 10.0.9
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 476:Plugin version: 5.0.1
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 477:Frame repr: <wx._core.Frame object at 0x000001A1E4E352D0>
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 501:Preparing replicator with D15 as a reference
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.replicate_layout 118:getting a list of all footprints on board
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 549:source anchor footprint is 'D15'
+Located on: ['/Status_In_1/']
+With filenames: ['Bosch_Status_In.kicad_sch']
+With sheet_id:['/Status_In_1/']
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 556:Corresponding footprints are 
+[('D16', ['/Status_In_2/']), ('D17', ['/Status_In_3/']), ('D15', ['/Status_In_1/'])]
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 568:Showing dialog
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/Status_In_1/', file:'Bosch_Status_In.kicad_sch'
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['D16', 'D17', 'D15']
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['D16', 'D17', 'D15']
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/Status_In_2/'], ['/Status_In_3/']]
+12-29 20:00:49 root 156:possible dst fp: ['D16', 'D17', 'D15']
+12-29 20:00:49 root 160:src nets: ['/STAT_1', '+3V3', 'Net-(D15-A)', '/Status_In_1/Bosch_State', 'GND']
+12-29 20:00:49 root 161:norm nets: ['', '+3V3', 'Bosch_State', 'GND', 'Net-(D15-A)']
+12-29 20:00:49 root 169:dst fp: D16, sheet path: /Status_In_2/, fp path: /Status_In_2/
+12-29 20:00:49 root 169:dst fp: D17, sheet path: /Status_In_2/, fp path: /Status_In_3/
+12-29 20:00:49 root 169:dst fp: D15, sheet path: /Status_In_2/, fp path: /Status_In_1/
+12-29 20:00:49 root 169:dst fp: D16, sheet path: /Status_In_3/, fp path: /Status_In_2/
+12-29 20:00:49 root 169:dst fp: D17, sheet path: /Status_In_3/, fp path: /Status_In_3/
+12-29 20:00:49 root 169:dst fp: D15, sheet path: /Status_In_3/, fp path: /Status_In_1/
+12-29 20:00:49 root 193:list of found dst fps: ['D16', 'D17']
+12-29 20:00:49 root 196:list of sheets for listbox: ['/Status_In_2/ (D16)', '/Status_In_3/ (D17)']
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1579:Level selected: ['/Status_In_1/']
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 435:Using frame-relative dialog position
+12-29 20:00:49 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 580:Dialog position: wx.Point(1680, 288)
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 477:constructing a list of sheets suitable for replication on level:'/Status_In_1/', file:'Bosch_Status_In.kicad_sch'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 489:possible dst fps are: ['D16', 'D17', 'D15']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 507:dst fps are: ['D16', 'D17', 'D15']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 519:suitable sheets are:[['/Status_In_2/'], ['/Status_In_3/']]
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 280:Replicating layout
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 289:Starting replication of sheets: [['/Status_In_2/'], ['/Status_In_3/']]
+on level: ['/Status_In_1/']
+with tracks=True, zone=True, text=True, text=True, intersecting=False, remove=False, locked footprints=False, group_only=False
+12-29 20:00:51 root 372:updating GUI message: 'Preparing for replication'
+12-29 20:00:51 root 377:updating GUI with: 0
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 359:Getting the list of source footprints
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 369:Getting the list of all the remaining footprints
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 376:Getting source tracks
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1395:Filtering list of tracks
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 380:Getting source zones
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 384:Getting source text items
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 388:Getting source drawing items
+12-29 20:00:51 root 372:updating GUI message: 'Replicating footprints'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 900:Replicating footprints
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 907:Replicating footprints on sheet ['/Status_In_2/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'R27'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '87A712F9-1723-46B3-9ACF-31D1DF33B734'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '87A712F9-1723-46B3-9ACF-31D1DF33B734'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'R29'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:da28a01b-fe71-42a0-bf9f-8766f9b635e7
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:0037378c-877d-4821-863e-f493ea292b71
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:c7b0eea2-b0fc-4dff-b305-a6acd1af4c15
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:76185f80-80a9-4ca1-9f23-d3f0f6f75615
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:a49d47b5-b014-4bbb-85bd-703cab8cb475
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:873a6ee9-4dfb-4a42-8bb1-428a08a0e8c6
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'R38'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '4FCF2A96-1F78-4763-901D-C01035B80B83'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '4FCF2A96-1F78-4763-901D-C01035B80B83'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'R39'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:617bd57c-5416-4c31-a9b7-bd7b8e733662
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:302cd2b6-2693-4e3b-96c8-8207e6efd8d3
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:c4f2c59e-b067-4572-af78-0bb31077cb7b
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:a3039366-ff4d-465e-9029-60f64d686892
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:826a195a-859a-4703-a9e6-af57520bf8ff
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:7a6417be-6f61-4756-b5be-f6f9d922335c
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'D15'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'D16'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:f871eedb-e9ad-4eed-acdb-3c752b76180f
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:304c5193-8e90-4635-a590-b4823e2986c6
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:34311f35-ff50-4351-831e-89a42c4605fa
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:d7d97b7e-d755-4832-99a1-a71df058be82
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:29ffb99c-f082-4b0e-8f7a-996739ea7cfe
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:1212c04b-069b-4394-8253-1989e9273986
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'D10'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'CAE89793-D07B-4049-B965-64BA766C468F'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'CAE89793-D07B-4049-B965-64BA766C468F'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'D11'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:3e131bea-260b-4ef3-9476-61247e171fb6
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:602c863a-fd69-415e-ac52-2625ba846e86
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:6d4164cc-81ef-43c9-b48d-78d4170ea5c5
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:4c3d6125-501f-419d-82bc-20c91561c6ad
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:e385faa5-6520-465a-9515-29b5fbdbc2b3
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:6d81537b-97c9-4585-8b8e-9460890240f0
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'C12'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '81ED98E1-786C-4B90-8E9A-8D90257200C9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '81ED98E1-786C-4B90-8E9A-8D90257200C9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'C13'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:1d4b0890-3c3e-4441-9996-d61f76808923
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:4b24ca35-b2b3-4e1b-b202-e8878d2c997b
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:147d5c87-d9f5-4592-9ae3-db4d84f81f77
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:8dac6e07-ade6-485c-9ee1-c4f33193f688
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:389304fd-1049-47e0-ac39-f61ca865355a
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:a8c4ec5b-ad99-44b3-b4ab-8106d402f1a2
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'R26'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'B2DE7491-BF48-4572-BF01-422DE2B9463C'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'B2DE7491-BF48-4572-BF01-422DE2B9463C'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'R28'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:842d4f9e-dd0f-4a36-b5d4-b81b15f9960d
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:c85074db-fd76-4aa2-9bc4-4eda4fb8e7bf
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:9a0940ed-c0e9-4822-bace-80502516264c
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:add558ac-dbe7-4a96-a3a4-99b9537a9c5a
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:518a3cb4-7e39-4cfa-bd26-c965a3aa161d
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:08c13a12-4533-417e-8b7b-eb4b75544a7c
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 907:Replicating footprints on sheet ['/Status_In_3/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'R27'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '87A712F9-1723-46B3-9ACF-31D1DF33B734'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '87A712F9-1723-46B3-9ACF-31D1DF33B734'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'R31'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:da28a01b-fe71-42a0-bf9f-8766f9b635e7
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:c5a2c744-3f01-4357-8464-6910e5330fd1
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:c7b0eea2-b0fc-4dff-b305-a6acd1af4c15
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:47dc2b16-b6f4-4a22-9d3c-47e19800d50c
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:a49d47b5-b014-4bbb-85bd-703cab8cb475
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:addc82cb-7144-49de-8a1b-748a7c39ef13
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'R38'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '4FCF2A96-1F78-4763-901D-C01035B80B83'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '4FCF2A96-1F78-4763-901D-C01035B80B83'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'R40'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:617bd57c-5416-4c31-a9b7-bd7b8e733662
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:7b15b19c-f04f-4f1e-87c0-78dd28c0ee06
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:c4f2c59e-b067-4572-af78-0bb31077cb7b
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:e7c4fb05-b6b0-4a6e-b455-7ef729628563
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:826a195a-859a-4703-a9e6-af57520bf8ff
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:8f66fac1-b03f-45ad-b2cf-8300389d888a
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'D15'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'D17'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:f871eedb-e9ad-4eed-acdb-3c752b76180f
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:0e49a606-7098-4aad-8298-c924bf587c9c
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:34311f35-ff50-4351-831e-89a42c4605fa
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:6c27e15e-2b35-4d05-9879-d963c1f0deba
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:29ffb99c-f082-4b0e-8f7a-996739ea7cfe
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:ce5e5ced-a345-4401-8729-0ea5a9bd7844
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'D10'
+12-29 20:00:51 root 377:updating GUI with: 83
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'CAE89793-D07B-4049-B965-64BA766C468F'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'CAE89793-D07B-4049-B965-64BA766C468F'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'D12'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:3e131bea-260b-4ef3-9476-61247e171fb6
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:1751bbac-5628-4542-bdd6-d80848eca1d4
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:6d4164cc-81ef-43c9-b48d-78d4170ea5c5
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:ea416f2f-9f0b-497d-8931-41a424d85f0f
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:e385faa5-6520-465a-9515-29b5fbdbc2b3
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:1e6782f1-1a5e-4812-b5b6-c74e02275ffd
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'C12'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: '81ED98E1-786C-4B90-8E9A-8D90257200C9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: '81ED98E1-786C-4B90-8E9A-8D90257200C9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'C14'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:1d4b0890-3c3e-4441-9996-d61f76808923
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:ecd27cba-fecb-42af-ad00-1c03cf40ab40
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:147d5c87-d9f5-4592-9ae3-db4d84f81f77
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:1a4d632c-61b6-4384-a888-97ae9f19a74b
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:389304fd-1049-47e0-ac39-f61ca865355a
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:76f4fb4e-21eb-4dfc-92a3-295f96c60bf0
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 925:Replicating footprint: 'R26'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'B2DE7491-BF48-4572-BF01-422DE2B9463C'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'B2DE7491-BF48-4572-BF01-422DE2B9463C'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 932:found match in dst footprint: 'R30'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:842d4f9e-dd0f-4a36-b5d4-b81b15f9960d
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:36953d1e-f622-4282-be89-a2cfd3743ea1
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:9a0940ed-c0e9-4822-bace-80502516264c
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:da1ead5f-77dd-420e-be02-41f9b48a7c09
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1027:Src text UUid:518a3cb4-7e39-4cfa-bd26-c965a3aa161d
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1028:Dst text UUid:4bb1b6f7-4a63-48cb-801f-e1e49cc0b8f6
+12-29 20:00:51 root 372:updating GUI message: 'Replicating tracks'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1051:Replicating tracks
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1057:Replicating tracks on sheet ['/Status_In_2/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Status_In_2/'] :[('/Status_In_1/Bosch_State', '/Status_In_2/Bosch_State'), ('/STAT_1', '/STAT_2'), ('+3V3', '+3V3'), ('Net-(D15-A)', 'Net-(D16-A)'), ('GND', 'GND')]
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1057:Replicating tracks on sheet ['/Status_In_3/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Status_In_3/'] :[('/Status_In_1/Bosch_State', '/Status_In_3/Bosch_State'), ('/STAT_1', '/STAT_3'), ('+3V3', '+3V3'), ('Net-(D15-A)', 'Net-(D17-A)'), ('GND', 'GND')]
+12-29 20:00:51 root 372:updating GUI message: 'Replicating zones'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1121:Replicating zones
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1128:Replicating zones on sheet ['/Status_In_2/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Status_In_2/'] :[('/Status_In_1/Bosch_State', '/Status_In_2/Bosch_State'), ('/STAT_1', '/STAT_2'), ('+3V3', '+3V3'), ('Net-(D15-A)', 'Net-(D16-A)'), ('GND', 'GND')]
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1128:Replicating zones on sheet ['/Status_In_3/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Status_In_3/'] :[('/Status_In_1/Bosch_State', '/Status_In_3/Bosch_State'), ('/STAT_1', '/STAT_3'), ('+3V3', '+3V3'), ('Net-(D15-A)', 'Net-(D17-A)'), ('GND', 'GND')]
+12-29 20:00:51 root 372:updating GUI message: 'Replicating text'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1210:Replicating text
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1217:Replicating text on sheet ['/Status_In_2/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1217:Replicating text on sheet ['/Status_In_3/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 root 372:updating GUI message: 'Replicating drawings'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1261:Replicating drawings
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1267:Replicating drawings on sheet ['/Status_In_2/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Status_In_2/'] :[('/Status_In_1/Bosch_State', '/Status_In_2/Bosch_State'), ('/STAT_1', '/STAT_2'), ('+3V3', '+3V3'), ('Net-(D15-A)', 'Net-(D16-A)'), ('GND', 'GND')]
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1287:replicating 0 drawins
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1267:Replicating drawings on sheet ['/Status_In_3/']
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 872:Src fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 876:Dst fp.id: 'FAD9C790-EF49-4925-B4D0-0803827C85B9'
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 829:Net pairs for sheet ['/Status_In_3/'] :[('/Status_In_1/Bosch_State', '/Status_In_3/Bosch_State'), ('/STAT_1', '/STAT_3'), ('+3V3', '+3V3'), ('Net-(D15-A)', 'Net-(D17-A)'), ('GND', 'GND')]
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1287:replicating 0 drawins
+12-29 20:00:51 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 296:Replication complete
